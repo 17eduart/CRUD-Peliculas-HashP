@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.SplitMenuButton?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.Pane?>
+
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26"
+      fx:controller="com.epn.conexion.demonconexion.LoginController"
+      xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <Label layoutX="258.0" layoutY="14.0" text="Inicio de Sesion" />
+      <Label layoutX="108.0" layoutY="54.0" text="Usuario: " />
+      <Label layoutX="108.0" layoutY="103.0" text="Contraseña: " />
+      <TextField fx:id="txt_user" layoutX="192.0" layoutY="50.0" />
+      <PasswordField fx:id="txt_password" layoutX="192.0" layoutY="90.0" />
+      <Label layoutX="108.0" layoutY="143.0" text="Rol: " />
+      <SplitMenuButton fx:id="button_rol" layoutX="181.0" layoutY="139.0" mnemonicParsing="false" text="Usuario">
+        <items>
+          <MenuItem mnemonicParsing="false" text="Administrador" onAction="#seleccionarRol"/>
+          <MenuItem mnemonicParsing="false" text="Usuario" onAction="#seleccionarRol"/>
+        </items>
+      </SplitMenuButton>
+      <Button fx:id="btn_iniciar" layoutX="166.0" layoutY="200.0" mnemonicParsing="false" text="Iniciar Sesion" onAction="#iniciarSesion"/>
+      <Button fx:id="btn_registrarse" layoutX="289.0" layoutY="200.0" mnemonicParsing="false" text="Registrarse" onAction="#registrarse"/>
+   </children>
+</Pane>
